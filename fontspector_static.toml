@@ -1,3 +1,6 @@
 exclude_checks = [
     'opentype/STAT/ital_axis',
 ]
+
+['name/repeating_characters']
+name_ids_to_be_skipped = [13]  # skip due to excessive output
